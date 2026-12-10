@@ -35,7 +35,7 @@ I run the study, write it up with its limits stated, and put it out as I go.
 
 ## 📍 Where I'm headed
 
-Actively looking for full-time roles in cyber security or AI security in the UK - SOC, IAM, threat/vulnerability, or AI security all fit what I've built so far. Open to relocating anywhere in the UK. A Master's is on the list for later, likely something between cyber security and AI.
+Actively looking for full-time roles in cyber security or AI security in the UK - SOC,Penetration Testing, IAM, threat/vulnerability, or AI security all fit what I've built so far. Open to relocating anywhere in the UK. A Master's is on the list for later, likely something between cyber security and AI.
 
 ---
 
