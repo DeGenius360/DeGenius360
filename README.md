@@ -1,55 +1,54 @@
-# Hey 👋
+# Hey, I'm Max 👋
 
-> Cyber Security graduate · Startup builder · AI tinkerer
+> BSc Cyber Security (First Class Honours) · AI Security Researcher · Builder
 
-BSc Cyber Security graduate, building something in the security space — an early-stage startup with a working MVP. I care about building tools that are actually useful, not just impressive on paper.
+Cyber Security graduate from Sheffield Hallam University, now doing independent, published research on AI agent security and building tools I'd actually want to use myself. I care about results that are demonstrably true, not just impressive-sounding - my research write-ups state their limits, and my code gets tested before it touches anything real.
 
 ---
 
 ## 🔐 What I'm into
 
-- **Offensive & Defensive Security** — from threat modelling to exploitation techniques; I like understanding both sides
-- **AI-powered tooling** — building agents, LLM pipelines, and systems that do genuinely useful things
-- **Personal knowledge systems** — obsessed with how we capture, organise, and retrieve information intelligently
-- **Cloud infrastructure** — getting more comfortable with the plumbing that makes it all run
+- **Offensive & defensive security** - two years of hands-on IAM experience in production (Leeds City Council), plus penetration testing and DFIR investigation at degree level
+- **AI agent security** - prompt injection, sandbox escapes, and how agentic pentesting tools actually behave versus how they're marketed
+- **AI-powered tooling** - agents, LLM pipelines, and small products that solve a real problem
+- **Cloud and automation** - Azure, GCP, Docker/Kubernetes, and the PowerShell/Python/Bash that holds it all together
+
+---
+
+## 📄 Published research
+
+I run the study, write it up with its limits stated, and put it out as I go.
+
+- **[GLM Pentesting Benchmark](https://github.com/DeGenius360/glm5_3_pentesting_benchmark)** - a controlled study of how AI models behave when asked to run a penetration test, across plain-chat and agentic-harness setups in an authorised university lab. Main finding: operator guidance before the first foothold explained outcomes better than which model was used.
+- **[SafeClawBench Qwen Scaling](https://github.com/DeGenius360/safeclawbench-scaling)** - an extension of the SafeClawBench agent-security benchmark (Tian et al.) across three model sizes. Found that much of the apparent "bigger models are riskier" signal was a measurement artefact from response truncation, and reported the smaller, pre-registered follow-up result honestly once I controlled for it.
+- **Paper 2 (in progress)** - a resource-constrained comparison of open-source AI pentesting harnesses, for practitioners with no premium model subscription and no cloud budget. Design and evidence base done, runs starting next.
 
 ---
 
 ## 🚀 What I'm building
 
-I'm working on a **cyber security startup** — currently in the design-partner phase with an MVP in the wild. I'm not ready to shout about the details publicly yet, but if you're in the security space and curious, feel free to reach out.
-
-Other recent experiments:
-- 🤖 **LLM-powered knowledge pipelines** — agent-driven systems for capturing and surfacing information automatically
-- 🛡️ **Security tooling** — projects at the intersection of automation and security operations
-- 🧠 **AI applications** — building on top of frontier models to solve real problems
-
-Most of my active work lives in private repos right now, but that's because it's work worth protecting.
+- **An early-stage security/AI tooling startup** - MVP built, currently in the design-partner phase. Not public yet, but happy to talk specifics if you're in the space.
+- **[LLM Knowledge Wiki](https://github.com/DeGenius360/llm-wiki-security)** - an agent-maintained, cross-linked markdown knowledge base for security reference material, built on Karpathy's published LLM Wiki pattern.
+- Smaller experiments in AI-assisted automation and home-lab security tooling.
 
 ---
 
 ## 📍 Where I'm headed
 
-Actively looking for **full-time roles in cyber security or AI** where I can keep building things that matter. I'm particularly drawn to teams that ship fast and think carefully.
-
-Long-term? I'd like to grow the startup, and eventually a Master's is on the cards too.
+Actively looking for full-time roles in cyber security or AI security in the UK - SOC, IAM, threat/vulnerability, or AI security all fit what I've built so far. Open to relocating anywhere in the UK. A Master's is on the list for later, likely something between cyber security and AI.
 
 ---
 
 ## 🛠️ Tech I work with
 
-`Python` · `AI/LLM APIs` · `Cloud (Azure)` · `Security tooling` · `Markdown-everything`
+`Python` · `PowerShell` · `Bash` · `Microsoft Sentinel` · `Splunk` · `Security Onion (Suricata + Zeek)` · `Entra ID / Active Directory` · `Azure` · `GCP` · `Docker` · `Kubernetes` · `Ollama` · `LangChain`
 
 ---
 
 ## 📬 Let's talk
 
-If you're a recruiter, potential collaborator, or just someone building interesting things in security or AI — I'm always happy to connect.
+Recruiter, researcher, or building something interesting in security or AI? I'm always happy to connect. I also talk through some of this research on [FrontierCyber](https://www.youtube.com/@anomanderrake9899) on YouTube.
 
 ---
 
-*Currently: building in public (quietly), seeking design partners, and open to the right opportunity.*
-<!---
-DeGenius360/DeGenius360 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+*Currently: writing up Paper 2, building in public where I can, and open to the right opportunity.*
